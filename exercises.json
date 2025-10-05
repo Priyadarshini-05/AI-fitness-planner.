@@ -1,0 +1,344 @@
+{
+  "exercises": [
+    {
+      "id": "ex1",
+      "name": "Push-ups",
+      "description": "Classic bodyweight exercise for chest, shoulders, and triceps",
+      "muscle_group": "chest",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Start in a high plank position with hands shoulder-width apart",
+        "Keep your body in a straight line from head to heels",
+        "Lower your body until your chest nearly touches the floor",
+        "Keep elbows close to your body at about 45 degrees",
+        "Push back up to the starting position"
+      ],
+      "calories_burned": 8.0,
+      "image_url": null
+    },
+    {
+      "id": "ex2",
+      "name": "Bodyweight Squats",
+      "description": "Fundamental lower body exercise for legs and glutes",
+      "muscle_group": "legs",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand with feet shoulder-width apart, toes slightly pointed out",
+        "Keep your chest up and back straight",
+        "Lower your hips back and down as if sitting in a chair",
+        "Go as low as you can while keeping heels on the ground",
+        "Push through your heels to return to standing position"
+      ],
+      "calories_burned": 10.0,
+      "image_url": null
+    },
+    {
+      "id": "ex3",
+      "name": "Plank",
+      "description": "Core strengthening isometric exercise",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Start in push-up position but rest on your forearms",
+        "Keep your body in a straight line from head to heels",
+        "Engage your core and glutes",
+        "Hold the position without letting hips sag or rise",
+        "Breathe normally throughout the exercise"
+      ],
+      "calories_burned": 5.0,
+      "image_url": null
+    },
+    {
+      "id": "ex4",
+      "name": "Lunges",
+      "description": "Unilateral leg exercise for balance and strength",
+      "muscle_group": "legs",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand with feet hip-width apart",
+        "Step forward with one leg, lowering your hips",
+        "Lower until both knees are bent at 90-degree angles",
+        "Keep front knee above ankle, back knee hovering above ground",
+        "Push back to starting position and alternate legs"
+      ],
+      "calories_burned": 9.0,
+      "image_url": null
+    },
+    {
+      "id": "ex5",
+      "name": "Glute Bridges",
+      "description": "Isolation exercise for glutes and hamstrings",
+      "muscle_group": "glutes",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Lie on your back with knees bent, feet flat on floor",
+        "Place arms at your sides with palms down",
+        "Lift hips off the ground until body forms straight line",
+        "Squeeze glutes at the top of the movement",
+        "Lower hips back to starting position with control"
+      ],
+      "calories_burned": 6.0,
+      "image_url": null
+    },
+    {
+      "id": "ex6",
+      "name": "Dumbbell Shoulder Press",
+      "description": "Compound exercise for shoulder development",
+      "muscle_group": "shoulders",
+      "equipment": "dumbbells",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Sit on bench with back support, hold dumbbells at shoulder height",
+        "Keep palms facing forward, elbows at 90 degrees",
+        "Press weights overhead until arms are fully extended",
+        "Keep core engaged and avoid arching back",
+        "Lower weights with control back to starting position"
+      ],
+      "calories_burned": 7.0,
+      "image_url": null
+    },
+    {
+      "id": "ex7",
+      "name": "Dumbbell Rows",
+      "description": "Back strengthening exercise",
+      "muscle_group": "back",
+      "equipment": "dumbbells",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Place left knee and hand on bench, right foot on floor",
+        "Hold dumbbell in right hand with arm extended",
+        "Pull dumbbell up toward chest, squeezing back muscles",
+        "Keep elbow close to body during movement",
+        "Lower weight with control and repeat"
+      ],
+      "calories_burned": 8.0,
+      "image_url": null
+    },
+    {
+      "id": "ex8",
+      "name": "Bicep Curls",
+      "description": "Isolation exercise for bicep development",
+      "muscle_group": "arms",
+      "equipment": "dumbbells",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand holding dumbbells at sides with palms facing forward",
+        "Keep elbows close to torso and shoulders relaxed",
+        "Curl weights up toward shoulders while contracting biceps",
+        "Pause at the top of the movement",
+        "Lower weights back to starting position with control"
+      ],
+      "calories_burned": 5.0,
+      "image_url": null
+    },
+    {
+      "id": "ex9",
+      "name": "Russian Twists",
+      "description": "Core exercise for oblique strength",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Sit on floor with knees bent and feet elevated",
+        "Lean back slightly to engage core",
+        "Clasp hands together and twist torso to the right",
+        "Return to center and twist to the left",
+        "Keep movements controlled and breathing steady"
+      ],
+      "calories_burned": 6.0,
+      "image_url": null
+    },
+    {
+      "id": "ex10",
+      "name": "Jumping Jacks",
+      "description": "Cardiovascular full-body exercise",
+      "muscle_group": "full_body",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand with feet together and arms at sides",
+        "Jump while spreading legs shoulder-width apart",
+        "Simultaneously raise arms overhead",
+        "Jump back to starting position",
+        "Maintain rhythm and continuous movement"
+      ],
+      "calories_burned": 12.0,
+      "image_url": null
+    },
+    {
+      "id": "ex11",
+      "name": "Burpees",
+      "description": "Full-body explosive exercise for strength and cardio",
+      "muscle_group": "full_body",
+      "equipment": "bodyweight",
+      "difficulty": "advanced",
+      "instructions": [
+        "Start in standing position",
+        "Drop into squat position with hands on floor",
+        "Kick feet back into plank position",
+        "Perform a push-up",
+        "Return feet to squat position and jump up explosively"
+      ],
+      "calories_burned": 15.0,
+      "image_url": null
+    },
+    {
+      "id": "ex12",
+      "name": "Mountain Climbers",
+      "description": "Dynamic core and cardio exercise",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Start in high plank position",
+        "Bring right knee toward chest",
+        "Quickly switch, bringing left knee toward chest",
+        "Continue alternating knees in running motion",
+        "Keep hips stable and core engaged throughout"
+      ],
+      "calories_burned": 10.0,
+      "image_url": null
+    },
+    {
+      "id": "ex13",
+      "name": "Tricep Dips",
+      "description": "Upper body exercise targeting triceps",
+      "muscle_group": "arms",
+      "equipment": "bodyweight",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Sit on edge of chair or bench with hands gripping edge",
+        "Slide forward off the chair supporting weight with arms",
+        "Lower body by bending elbows to 90 degrees",
+        "Keep elbows pointing backward, not out to sides",
+        "Push back up to starting position using triceps"
+      ],
+      "calories_burned": 7.0,
+      "image_url": null
+    },
+    {
+      "id": "ex14",
+      "name": "Leg Raises",
+      "description": "Lower abdominal strengthening exercise",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Lie on back with legs extended and arms at sides",
+        "Place hands under lower back for support",
+        "Keeping legs straight, raise them to vertical position",
+        "Lower legs slowly toward floor without touching",
+        "Maintain controlled movement throughout"
+      ],
+      "calories_burned": 6.0,
+      "image_url": null
+    },
+    {
+      "id": "ex15",
+      "name": "Wall Sit",
+      "description": "Isometric exercise for quadriceps endurance",
+      "muscle_group": "legs",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand with back against wall",
+        "Walk feet forward about 2 feet from wall",
+        "Slide down wall until knees are bent at 90 degrees",
+        "Keep back flat against wall",
+        "Hold position for desired time duration"
+      ],
+      "calories_burned": 4.0,
+      "image_url": null
+    },
+    {
+      "id": "ex16",
+      "name": "Dumbbell Chest Press",
+      "description": "Upper body compound exercise for chest development",
+      "muscle_group": "chest",
+      "equipment": "dumbbells",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Lie on bench with dumbbells held at chest level",
+        "Keep feet flat on floor for stability",
+        "Press dumbbells upward until arms are fully extended",
+        "Keep wrists straight and maintain control",
+        "Lower dumbbells slowly back to starting position"
+      ],
+      "calories_burned": 8.0,
+      "image_url": null
+    },
+    {
+      "id": "ex17",
+      "name": "Calf Raises",
+      "description": "Isolation exercise for calf muscles",
+      "muscle_group": "legs",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand upright with feet hip-width apart",
+        "Hold onto wall or chair for balance if needed",
+        "Raise heels off ground, standing on balls of feet",
+        "Pause at the top of the movement",
+        "Lower heels back to ground with control"
+      ],
+      "calories_burned": 4.0,
+      "image_url": null
+    },
+    {
+      "id": "ex18",
+      "name": "Bird Dog",
+      "description": "Core stability and balance exercise",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Start on all fours with hands under shoulders, knees under hips",
+        "Extend right arm forward and left leg backward simultaneously",
+        "Keep back straight and avoid rotating hips",
+        "Hold for a moment, then return to starting position",
+        "Alternate with left arm and right leg"
+      ],
+      "calories_burned": 5.0,
+      "image_url": null
+    },
+    {
+      "id": "ex19",
+      "name": "High Knees",
+      "description": "Cardiovascular exercise with core engagement",
+      "muscle_group": "full_body",
+      "equipment": "bodyweight",
+      "difficulty": "beginner",
+      "instructions": [
+        "Stand with feet hip-width apart",
+        "Run in place while bringing knees up to hip level",
+        "Pump arms in running motion",
+        "Maintain quick, controlled movements",
+        "Keep core engaged and back straight"
+      ],
+      "calories_burned": 11.0,
+      "image_url": null
+    },
+    {
+      "id": "ex20",
+      "name": "Side Plank",
+      "description": "Core exercise focusing on oblique strength",
+      "muscle_group": "core",
+      "equipment": "bodyweight",
+      "difficulty": "intermediate",
+      "instructions": [
+        "Lie on side with legs straight and feet stacked",
+        "Prop up on forearm with elbow under shoulder",
+        "Lift hips off ground creating straight line from head to feet",
+        "Hold position while keeping core engaged",
+        "Repeat on other side"
+      ],
+      "calories_burned": 5.0,
+      "image_url": null
+    }
+  ]
+}

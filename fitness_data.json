@@ -1,0 +1,135 @@
+{
+  "fitness_tips": [
+    {
+      "id": "tip1",
+      "category": "nutrition",
+      "content": "To lose weight, maintain a calorie deficit of 500-1000 calories per day for safe and sustainable weight loss of 0.5-1 kg per week.",
+      "tags": ["weight_loss", "calories", "nutrition"]
+    },
+    {
+      "id": "tip2",
+      "category": "nutrition",
+      "content": "For muscle gain, consume 1.6-2.2 grams of protein per kg of body weight daily to support muscle repair and growth.",
+      "tags": ["muscle_gain", "protein", "nutrition"]
+    },
+    {
+      "id": "tip3",
+      "category": "hydration",
+      "content": "Stay hydrated by drinking at least 2-3 liters of water daily. Increase intake during workouts and in hot weather.",
+      "tags": ["hydration", "water", "recovery"]
+    },
+    {
+      "id": "tip4",
+      "category": "training",
+      "content": "Include both cardio and strength training in your fitness routine for balanced physical development and overall health.",
+      "tags": ["cardio", "strength_training", "balanced_workout"]
+    },
+    {
+      "id": "tip5",
+      "category": "recovery",
+      "content": "Get 7-9 hours of quality sleep for optimal recovery, hormone regulation, and exercise performance.",
+      "tags": ["sleep", "recovery", "performance"]
+    },
+    {
+      "id": "tip6",
+      "category": "nutrition",
+      "content": "Eat a balanced breakfast within 1-2 hours of waking up to kickstart your metabolism and provide energy for the day.",
+      "tags": ["breakfast", "metabolism", "nutrition"]
+    },
+    {
+      "id": "tip7",
+      "category": "training",
+      "content": "Always include warm-up and cool-down periods in your workouts to prevent injuries and improve flexibility.",
+      "tags": ["warm_up", "cool_down", "injury_prevention"]
+    },
+    {
+      "id": "tip8",
+      "category": "nutrition",
+      "content": "Focus on whole foods like fruits, vegetables, lean proteins, and whole grains rather than processed foods for better nutrition.",
+      "tags": ["whole_foods", "nutrition", "health"]
+    },
+    {
+      "id": "tip9",
+      "category": "training",
+      "content": "Practice progressive overload by gradually increasing weight, reps, or sets to continue making strength gains.",
+      "tags": ["progressive_overload", "strength", "progress"]
+    },
+    {
+      "id": "tip10",
+      "category": "recovery",
+      "content": "Allow 48 hours of recovery time for each muscle group between strength training sessions for optimal muscle repair.",
+      "tags": ["recovery", "muscle_repair", "training_frequency"]
+    },
+    {
+      "id": "tip11",
+      "category": "nutrition",
+      "content": "Time your carbohydrate intake around workouts for energy and recovery - before for fuel, after for replenishment.",
+      "tags": ["carb_timing", "workout_nutrition", "energy"]
+    },
+    {
+      "id": "tip12",
+      "category": "training",
+      "content": "Maintain proper form during exercises to maximize effectiveness and minimize risk of injury.",
+      "tags": ["form", "safety", "effectiveness"]
+    },
+    {
+      "id": "tip13",
+      "category": "mental_health",
+      "content": "Set realistic, measurable goals and track your progress to stay motivated on your fitness journey.",
+      "tags": ["goal_setting", "motivation", "progress_tracking"]
+    },
+    {
+      "id": "tip14",
+      "category": "nutrition",
+      "content": "Include healthy fats like avocados, nuts, and olive oil in your diet for hormone production and nutrient absorption.",
+      "tags": ["healthy_fats", "hormones", "nutrition"]
+    },
+    {
+      "id": "tip15",
+      "category": "training",
+      "content": "Vary your workout routine every 4-6 weeks to prevent plateaus and keep your body challenged.",
+      "tags": ["workout_variety", "plateau_prevention", "adaptation"]
+    }
+  ],
+  "meal_plan_templates": {
+    "weight_loss": {
+      "breakfast": "300-400 calories with protein and fiber",
+      "lunch": "400-500 calories with lean protein and vegetables",
+      "dinner": "400-500 calories with balanced macronutrients",
+      "snacks": "100-200 calories of protein or fruit"
+    },
+    "muscle_gain": {
+      "breakfast": "400-500 calories with protein and complex carbs",
+      "lunch": "500-600 calories with protein and healthy carbs",
+      "dinner": "500-600 calories with protein and vegetables",
+      "snacks": "200-300 calories of protein and carbs"
+    },
+    "maintenance": {
+      "breakfast": "350-450 calories balanced meal",
+      "lunch": "450-550 calories with variety",
+      "dinner": "450-550 calories balanced meal",
+      "snacks": "150-250 calories healthy options"
+    }
+  },
+  "workout_principles": {
+    "fitt_principle": {
+      "frequency": "How often you exercise",
+      "intensity": "How hard you exercise",
+      "time": "How long you exercise",
+      "type": "What kind of exercise you do"
+    },
+    "progressive_overload": "Gradually increasing the demands on your musculoskeletal system",
+    "specificity": "Training should be relevant and appropriate to the sport or goal",
+    "reversibility": "Use it or lose it - fitness improvements are lost when training stops"
+  },
+  "common_mistakes": [
+    "Skipping warm-up and cool-down",
+    "Poor form and technique",
+    "Not eating enough protein",
+    "Overtraining without adequate rest",
+    "Comparing progress to others",
+    "Setting unrealistic expectations",
+    "Neglecting hydration",
+    "Focusing only on scale weight"
+  ]
+}
